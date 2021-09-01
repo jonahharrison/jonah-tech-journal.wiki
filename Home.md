@@ -1,7 +1,6 @@
 # Jonah's Tech Journal
 ## Course Journal
-* {[SYS-140]}
-
+* {[SYS255-F19]}
 ***
 
 # Topics
