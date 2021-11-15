@@ -1,0 +1,1 @@
+Went to vmware which was installed and downloaded the file and created a virtual machine
