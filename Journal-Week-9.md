@@ -1,0 +1,1 @@
+I read the chapter and took notes for Network Overview and Topologies
