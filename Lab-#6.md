@@ -1,0 +1,1 @@
+I went into my virtual machine and changed all the settings according to the instructions and took a screenshot
