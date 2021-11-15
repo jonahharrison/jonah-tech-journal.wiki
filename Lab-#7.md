@@ -1,0 +1,1 @@
+I went through the accesibility options in windows and inverted the colors and added the on-screen keyboard
