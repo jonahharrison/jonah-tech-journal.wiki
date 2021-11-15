@@ -1,0 +1,1 @@
+I went to newegg and searched for a computer that was cheap and decent for the price
