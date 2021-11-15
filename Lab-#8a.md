@@ -1,0 +1,1 @@
+i went into windows command prompt and typed in the commands on the instructions and took screenshots of the results
