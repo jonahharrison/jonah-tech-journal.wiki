@@ -1,0 +1,1 @@
+I went to windows command prompt and did TCP-View and whois and typed those commands and screenshot the results
